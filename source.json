@@ -9,19 +9,19 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "versions": [
         {
-          "version": "21.49.5",
-          "buildVersion": "21.49.5",
-          "date": "2026-12-07T17:57:10Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
-          "size": 145153499,
+          "version": "21.50.4",
+          "buildVersion": "21.50.4",
+          "date": "2026-12-13T21:15:42Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "size": 146182910,
           "minOSVersion": "17.0"
         },
         {
           "version": "21.33.6",
           "buildVersion": "21.33.6",
-          "date": "2026-12-07T17:57:10Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 134790043,
+          "date": "2026-12-13T21:15:42Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 134948183,
           "minOSVersion": "16.0"
         }
       ],
