@@ -168,7 +168,7 @@ class SyncTests(unittest.TestCase):
         versions = doc["apps"][0]["versions"]
         self.assertEqual(len(versions), 2)
         self.assertTrue(all(v["downloadURL"].startswith("https://github.com/itzzace/ytkace/releases/download/") for v in versions))
-        self.assertFalse(any("dfernandezdaw/ytkace-altstore/releases/download" in v["downloadURL"] for v in versions))
+        self.assertFalse(any("davidfrdev/ytkace-altstore/releases/download" in v["downloadURL"] for v in versions))
 
     def test_sync_uses_upstream_urls_without_release_api_or_token(self):
         ios16 = {"name": "YTKACE_1.1.8_YouTube_iOS16_21.33.6.ipa", "size": 100, "browser_download_url": "https://github.com/itzzace/ytkace/releases/download/v1.1.8/YTKACE_1.1.8_YouTube_iOS16_21.33.6.ipa"}
