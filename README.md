@@ -6,7 +6,7 @@ This repository publishes a public AltStore source for the latest YTKACE release
 
 Add this URL in AltStore:
 
-**https://raw.githubusercontent.com/dfernandezdaw/ytkace-altstore/main/source.json**
+**https://raw.githubusercontent.com/davidfrdev/ytkace-altstore/main/source.json**
 
 AltStore receives one or two versions, depending on the IPA assets in the latest upstream release. Each version keeps the official download URL and the minimum iOS version extracted from its package.
 
